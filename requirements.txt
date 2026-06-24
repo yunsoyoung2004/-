@@ -1,0 +1,12 @@
+pandas
+numpy
+requests
+python-dotenv
+scikit-learn
+joblib
+openpyxl
+streamlit
+plotly
+Pillow
+torch
+torchvision
